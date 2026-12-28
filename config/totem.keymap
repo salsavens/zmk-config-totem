@@ -118,7 +118,7 @@
 
         BTmk1 {
             bindings = <
-       &none  &none  &none  &none  &none    &bt BT_SEL 0     &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+       &none  &to 8  &none  &none  &none    &bt BT_SEL 0     &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
        &none  &none  &none  &none  &none    &kp KP_NUMBER_6  &none         &none         &none         &none
 &none  &none  &none  &none  &none  &none    &bt BT_CLR       &none         &none         &none         &none         &bt BT_CLR_ALL
                      &none  &none  &none    &none            &none         &none
@@ -134,12 +134,21 @@
             >;
         };
 
+        gaming {
+            bindings = <
+                &kp Q  &kp W  &kp F             &kp P      &kp B      &kp J             &kp L            &kp U         &kp Y    &to 0
+                &kp A  &kp R  &kp S             &kp T      &kp G      &kp M             &kp N            &kp E         &kp I    &kp O
+&kp LEFT_SHIFT  &kp Z  &kp X  &kp C             &kp D      &kp V      &kp K             &kp H            &kp COMMA     &kp DOT  &kp FSLH  &kp LEFT_ALT
+                              &kp LEFT_CONTROL  &kp SPACE  &kp TAB    &hrmR RET ESCAPE  &lt 3 BACKSPACE  &lt 5 DELETE
+            >;
+        };
+
         void {
             bindings = <
-       &none  &none  &none  &none  &none    &none  &none  &none  &none  &none
-       &none  &none  &none  &none  &none    &none  &none  &none  &none  &none
-&none  &none  &none  &none  &none  &none    &none  &none  &none  &none  &none  &none
-                     &none  &none  &none    &none  &none  &none
+        &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
+        &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
